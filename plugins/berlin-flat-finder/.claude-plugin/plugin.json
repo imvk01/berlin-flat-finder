@@ -1,0 +1,9 @@
+{
+  "name": "berlin-flat-finder",
+  "version": "0.1.0",
+  "description": "Find and apply for flats in Berlin: searches the big housing sites in your own Chrome, checks real all-in costs, keeps a tracker and sends enquiries you approve.",
+  "author": {
+    "name": "imvk01"
+  },
+  "keywords": ["berlin", "housing", "apartment", "wohnung", "immoscout24", "wunderflats", "wg-gesucht"]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "berlin-flat-finder",
+  "owner": {
+    "name": "imvk01"
+  },
+  "metadata": {
+    "description": "Find and apply for flats in Berlin with Claude: searches the big housing sites in your own Chrome, checks real all-in costs, tracks every listing and sends enquiries you approve."
+  },
+  "plugins": [
+    {
+      "name": "berlin-flat-finder",
+      "source": "./plugins/berlin-flat-finder",
+      "description": "Search ImmoScout24, Wunderflats, WG-Gesucht, Kleinanzeigen and more for a Berlin flat, keep a tracker, and send German/English enquiries after your OK.",
+      "version": "0.1.0",
+      "category": "productivity"
+    }
+  ]
+}
